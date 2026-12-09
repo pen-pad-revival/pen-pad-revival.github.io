@@ -7,7 +7,7 @@ A [reveal.js](https://revealjs.com/) slide deck, about 7 minutes plus 3 minutes 
 of [Nordic Hackathon 2026](https://nordichackathon2026.blogs.dsv.su.se/). It covers:
 
 - the challenge
-- the [contributions](https://pen-pad-revival.github.io/challenge/), with honorable mentions (two contribution slides are hidden until finished)
+- the [contributions](https://pen-pad-revival.github.io/challenge/), with honorable mentions 
 - the revival part, including the post-hackathon [Clinergy-style web remake](https://erik-sundvalls-bots.github.io/penpad-clinergy-workbench/remake/)
 - possible implications for EHR UX, plus discussion and older inspiration sources
 
