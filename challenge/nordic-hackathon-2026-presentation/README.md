@@ -1,5 +1,7 @@
 # PEN&PAD revived – Nordic Hackathon 2026 online bonus track (presentation)
 
+Explore the presentation live at [https://pen-pad-revival.github.io/challenge/nordic-hackathon-2026-presentation/](https://pen-pad-revival.github.io/challenge/nordic-hackathon-2026-presentation/)
+
 A [reveal.js](https://revealjs.com/) slide deck, about 7 minutes plus 3 minutes for questions, on the
 [online PEN&PAD bonus track](https://docs.google.com/document/d/1_iXmggDJ45WfjTMyL-k7q_DANBMV3PqW78uLPXiW-GY/edit)
 of [Nordic Hackathon 2026](https://nordichackathon2026.blogs.dsv.su.se/). It covers:
