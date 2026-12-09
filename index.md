@@ -274,5 +274,5 @@ The detailed instructions, and the list of existing contributions, are in the ch
 * [Challenge folder on GitHub](https://github.com/pen-pad-revival/pen-pad-revival.github.io/tree/main/challenge)
 * [Challenge instructions (README)](https://github.com/pen-pad-revival/pen-pad-revival.github.io/blob/main/challenge/README.md)
 * [Challenge and existing contributions](https://pen-pad-revival.github.io/challenge/) (the same README, also published as webpage on this site)
-* Reslults from The [Nordic Hackathon 2026] are described in an [online HTML presentation with links to background and the four resulting hackathon contributions](https://pen-pad-revival.github.io/challenge/nordic-hackathon-2026-presentation/)
+* Reslults from The [Nordic Hackathon 2026](https://nordichackathon2026.blogs.dsv.su.se/) are described in an [online HTML presentation with links to background and the four resulting hackathon contributions](https://pen-pad-revival.github.io/challenge/nordic-hackathon-2026-presentation/)
 
