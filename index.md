@@ -263,9 +263,8 @@ Clinergy was a structured data entry system for primary care built on the PEN&PA
     * Thanks to [Håkan Örman](https://liu.se/en/employee/hakpe59) for providing remote login to a working Clinergy demo installation at Linköping University (It is still used in teaching!)
 
 ## Help wanted
-* Experd/nerd-competence needed for exploring and documenting how the old Windows XP based Clinergy demo can be installed and run in emulators on Linux, Mac OS and Windows 10+
+* Creation of pedagogical material from interviews and PEN&PAD-related papers (focused video snippets, transcriptions, summaries, tutorials etc.) in order to inspire a new generation of developers, clinicians and informaticians to revive the PEN&PAD and Clinergy approach using the tools available today.
 * Website editing
-* Creation of pedagogical material from interviews and PEN&PAD-related papers (focused video snippets, transcriptions, summaries, tutorials etc.) in order to inspire a new generation of developers, clinicians and informaticians to revive the PEN & PAD approach using the tools available today.
 
 ## Challenge
 This can be suitable as student projects, hackathon challenges, personal learning projects etc. Use low/no-code tools and user centered design to recreate approaches from PEN&PAD, then share your work in the challenge folder.
@@ -274,5 +273,6 @@ The detailed instructions, and the list of existing contributions, are in the ch
 
 * [Challenge folder on GitHub](https://github.com/pen-pad-revival/pen-pad-revival.github.io/tree/main/challenge)
 * [Challenge instructions (README)](https://github.com/pen-pad-revival/pen-pad-revival.github.io/blob/main/challenge/README.md)
-* [Existing contributions](https://pen-pad-revival.github.io/challenge/) (the same README, also published on this site)
+* [Challenge and existing contributions](https://pen-pad-revival.github.io/challenge/) (the same README, also published as webpage on this site)
+* Reslults from The [Nordic Hackathon 2026] are described in an [online HTML presentation with links to background and the four resulting hackathon contributions](https://pen-pad-revival.github.io/challenge/nordic-hackathon-2026-presentation/)
 
